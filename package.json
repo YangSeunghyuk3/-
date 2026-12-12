@@ -1,0 +1,17 @@
+{
+  "name": "augmented-yutnori-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "친구 초대형 증강 윷놀이 실시간 방 서버",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
